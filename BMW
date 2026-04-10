@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BMW Series</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* Background Car Image */
+    background: url("https://images.unsplash.com/photo-1555215695-3004980ad54e") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Blue border container */
+.container {
+    border: 5px solid #0066cc;
+    width: 85%;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.90); /* semi-transparent */
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #003399;
+    font-size: 50px;
+}
+
+/* Left Menu */
+.menu {
+    width: 30%;
+    float: left;
+    border-right: 3px solid #0066cc;
+    padding-right: 15px;
+}
+
+.menu h2 {
+    color: #0066cc;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    background: #e6f0ff;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Right Content */
+.content {
+    width: 65%;
+    float: right;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    border: 1px solid #0066cc;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background: #0066cc;
+    color: white;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container clearfix">
+
+<h1>BMW</h1>
+
+<div class="menu">
+<h2>BMW Series</h2>
+<ul>
+    <li>BMW 1 Series</li>
+    <li>BMW 2 Series</li>
+    <li>BMW 3 Series</li>
+    <li>BMW 4 Series</li>
+    <li>BMW 5 Series</li>
+    <li>BMW 7 Series</li>
+    <li>BMW 8 Series</li>
+    <li>BMW X1</li>
+    <li>BMW X3</li>
+    <li>BMW X5</li>
+    <li>BMW X7</li>
+    <li>BMW i4</li>
+    <li>BMW iX</li>
+</ul>
+</div>
+
+<div class="content">
+<h2>Price & EMI (Approx.)</h2>
+
+<table>
+<tr>
+    <th>Model</th>
+    <th>Price (INR)</th>
+    <th>EMI / Month</th>
+</tr>
+<tr><td>BMW 1 Series</td><td>₹35,00,000</td><td>₹48,000</td></tr>
+<tr><td>BMW 2 Series</td><td>₹45,00,000</td><td>₹60,000</td></tr>
+<tr><td>BMW 3 Series</td><td>₹55,00,000</td><td>₹75,000</td></tr>
+<tr><td>BMW 4 Series</td><td>₹65,00,000</td><td>₹85,000</td></tr>
+<tr><td>BMW 5 Series</td><td>₹70,00,000</td><td>₹95,000</td></tr>
+<tr><td>BMW 7 Series</td><td>₹1,70,00,000</td><td>₹2,20,000</td></tr>
+<tr><td>BMW 8 Series</td><td>₹1,30,00,000</td><td>₹1,75,000</td></tr>
+<tr><td>BMW X1</td><td>₹50,00,000</td><td>₹70,000</td></tr>
+<tr><td>BMW X3</td><td>₹65,00,000</td><td>₹88,000</td></tr>
+<tr><td>BMW X5</td><td>₹95,00,000</td><td>₹1,25,000</td></tr>
+<tr><td>BMW X7</td><td>₹1,20,00,000</td><td>₹1,60,000</td></tr>
+<tr><td>BMW i4</td><td>₹75,00,000</td><td>₹1,00,000</td></tr>
+<tr><td>BMW iX</td><td>₹1,40,00,000</td><td>₹1,90,000</td></tr>
+</table>
+
+</div>
+</div>
+
+</body>
+</html>
